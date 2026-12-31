@@ -1,0 +1,6 @@
+{
+  "name": "FPV Strike 3D: Anti-Armor",
+  "description": "Simulador táctico de drones FPV atacando tanques y blindados en un campo abierto realista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
